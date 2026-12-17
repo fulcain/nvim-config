@@ -54,6 +54,7 @@
   ],
   "json.schemaDownload.trustedDomains": {
     "https://raw.githubusercontent.com": true,
-    "https://ui.shadcn.com": true
+    "https://ui.shadcn.com": true,
+    "https://www.schemastore.org": true
   }
 }
