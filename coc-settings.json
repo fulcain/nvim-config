@@ -53,6 +53,7 @@
     "json"
   ],
   "json.schemaDownload.trustedDomains": {
-    "https://raw.githubusercontent.com": true
+    "https://raw.githubusercontent.com": true,
+    "https://ui.shadcn.com": true
   }
 }
